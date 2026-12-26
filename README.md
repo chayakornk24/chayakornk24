@@ -1,4 +1,4 @@
-
+![Chayakorn Kaewpinit](ฺBanner.png)
 # Chayakorn Kaewpinit
 
 Electrical Engineering Student at Kasetsart University  
