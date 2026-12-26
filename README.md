@@ -74,5 +74,6 @@ Music genre classification using machine learning and deep learning, with compar
 Open to internship opportunities, research collaborations, and professional discussions in AI, Machine Learning, Computer Vision, and Electrical Engineering.
 
 <a href="https://www.linkedin.com/in/chayakornk"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgZmlsbD0iIzBBNjZDMiIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMiIvPjx0ZXh0IHg9IjMiIHk9IjE5IiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIyMCI%2BaW48L3RleHQ%2BPC9zdmc%2B" alt="LinkedIn"></a>
-<a href="mailto:chayakorn.mac@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=chayakorn.mac@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>
+
 
