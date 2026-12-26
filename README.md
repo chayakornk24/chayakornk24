@@ -31,18 +31,36 @@ and AI techniques to practical problems.
 
 ## Featured Projects
 
-### Blood Cell Analysis System
-AI-assisted blood cell detection and classification
-for veterinary research.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-*Senior project — currently in development.*
+<img src="blood-cell-demo.png" width="100%" alt="Illustrative interface mockup">
 
-### [Thai Music Genre Classification](https://github.com/chayakornk24/Thai-Music-Genre-Classification)
+<strong>Blood Cell Analysis System</strong>
+
+AI-assisted canine blood cell detection, counting, and classification for veterinary research.
+
+<sub>YOLO · Python · Computer Vision · Deep Learning</sub>
+
+<sub>Senior Project · Ongoing</sub>
+
+<sub><i>Illustrative mockup using synthetic data. Research assets are not publicly disclosed.</i></sub>
+
+</td>
+<td width="50%" valign="top">
+
+<strong>Thai Music Genre Classification</strong>
+
 Music genre classification using KNN and Neural Networks.
 
-### [Triangular Taper Transmission Line](https://github.com/chayakornk24/triangular-taper-line)
-Microwave transmission line design, simulation,
-fabrication, and measurement.
+<sub>Python · TensorFlow · Keras · Scikit-learn</sub>
+
+<a href="https://github.com/chayakornk24/Thai-Music-Genre-Classification">View Repository</a>
+
+</td>
+</tr>
+</table>
 
 ## Connect with Me
 
