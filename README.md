@@ -29,13 +29,14 @@ and AI techniques to practical problems.
 ![YOLO](https://img.shields.io/badge/YOLO-21262D?style=flat-square&logo=ultralytics&logoColor=white)
 
 
+
 ## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="blood-cell-demo.png" width="100%" alt="Illustrative interface mockup">
+<img src="blood-cell-demo.png" width="100%">
 
 <strong>Blood Cell Analysis System</strong>
 
@@ -45,22 +46,29 @@ AI-assisted canine blood cell detection, counting, and classification for veteri
 
 <sub>Senior Project · Ongoing</sub>
 
-<sub><i>Illustrative mockup using synthetic data. Research assets are not publicly disclosed.</i></sub>
+<sub><i>Illustrative interface mockup. Research assets are not publicly disclosed.</i></sub>
 
 </td>
 <td width="50%" valign="top">
 
-<strong>Thai Music Genre Classification</strong>
+<a href="https://github.com/chayakornk24/Thai-Music-Genre-Classification">
+<img src="thai-music-demo.png" width="100%">
+</a>
 
-Music genre classification using KNN and Neural Networks.
+<strong><a href="https://github.com/chayakornk24/Thai-Music-Genre-Classification">Thai Music Genre Classification</a></strong>
+
+Music genre classification using machine learning and deep learning, with comparative model evaluation.
 
 <sub>Python · TensorFlow · Keras · Scikit-learn</sub>
 
-<a href="https://github.com/chayakornk24/Thai-Music-Genre-Classification">View Repository</a>
+<sub>Deep Learning Course Project</sub>
+
+<sub><i>Illustrative ML/DL workflow.</i></sub>
 
 </td>
 </tr>
 </table>
+
 
 ## Connect with Me
 
