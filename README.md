@@ -1,67 +1,38 @@
-![Chayakorn Kaewpinit](ฺBanner.png)
-# Chayakorn Kaewpinit
 
-Electrical Engineering Student at Kasetsart University  
-International Undergraduate Program (IUP) | Bangkok, Thailand
+![Chayakorn Kaewpinit](Banner.png)
 
-I am an engineering student interested in Artificial Intelligence, Machine Learning, Computer Vision, and Digital Signal Processing. My projects focus on applying computational techniques to practical engineering problems.
+## About Me
 
-## Selected Projects
+I am an Electrical Engineering student at Kasetsart
+University with interests in Artificial Intelligence,
+Machine Learning, Deep Learning, and Computer Vision.
 
-### Canine Blood Cell Detection and Classification
-**Senior Research Project · Ongoing**
+My work focuses on applying engineering principles
+and AI techniques to practical problems.
 
-A deep learning project focused on AI-assisted canine blood cell detection and classification.
+## Technical Interests
 
-**Technologies:** YOLO, Python, Computer Vision, Deep Learning
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Computer Vision
+- Image Processing
+- Embedded AI & Intelligent Systems
 
-The original research models, datasets, and implementation are not publicly distributed.
+## Featured Projects
 
----
+### Blood Cell Analysis System
+AI-assisted blood cell detection and classification
+for veterinary research.
 
-### Thai Music Genre Classification
+*Senior project — currently in development.*
 
-A machine learning and deep learning project comparing KNN and neural networks for Thai music genre classification.
+### [Thai Music Genre Classification](https://github.com/chayakornk24/Thai-Music-Genre-Classification)
+Music genre classification using KNN and Neural Networks.
 
-**Technologies:** Python, TensorFlow, Keras, Scikit-learn
+### [Triangular Taper Transmission Line](https://github.com/chayakornk24/triangular-taper-line)
+Microwave transmission line design, simulation,
+fabrication, and measurement.
 
-[View GitHub Repository](https://github.com/chayakornk24/Thai-Music-Genre-Classification)
+## Connect with Me
 
----
-
-### Ambulance Siren Waveform Analysis and Optimization
-
-A digital signal processing project investigating siren waveform performance under traffic noise conditions.
-
-**Technologies:** MATLAB, FFT, STFT, FM, SNR Analysis
-
----
-
-### Triangular Taper Transmission Line
-
-A microwave engineering project involving transmission line design, simulation, fabrication, and measurement.
-
-[View GitHub Repository](https://github.com/chayakornk24/triangular-taper-line)
-
-## Technical Skills
-
-| Area | Technologies |
-| --- | --- |
-| Programming | Python, MATLAB, C, SQL (Basic) |
-| Machine Learning | KNN, SVM, Regression, Random Forest |
-| Deep Learning | YOLO, TensorFlow, Keras, CNN, MLP |
-| Computer Vision | Object Detection, Image Classification, Transfer Learning |
-| Signal Processing | FFT, STFT, PSD, FM, SNR Analysis |
-| Data Analysis | NumPy, Pandas, Matplotlib, Scikit-learn |
-
-## Research Interests
-
-- Artificial Intelligence and Machine Learning
-- Computer Vision
-- Edge AI and Embedded AI
-- Digital Signal Processing
-- Applied Engineering Research
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/chayakornk)
+[LinkedIn](https://www.linkedin.com/in/chayakornk) ·
+[Email](mailto:chayakorn.mac@gmail.com)
