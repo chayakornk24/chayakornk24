@@ -1,15 +1,12 @@
 
 ![Chayakorn Kaewpinit](Banner.png)
 
+
 ## About Me
 
-I am an Electrical Engineering student at Kasetsart
-University with interests in Artificial Intelligence,
-Machine Learning, Deep Learning, and Computer Vision.
+I am an Electrical Engineering student at Kasetsart University, passionate about **Artificial Intelligence, Machine Learning, and Computer Vision**.
 
-My work focuses on applying engineering principles
-and AI techniques to practical problems.
-
+My focus is on bridging engineering and AI to develop intelligent, efficient, and practical solutions for real-world challenges, with a growing interest in **Edge AI and Embedded Systems**.
 
 ## Technical Skills
 
